@@ -2,7 +2,7 @@
 
 This skript allows you to give your players access to custom item shops. Currently, only essentials/vault balanceis supported.
 
-Place the skript inside your /scripts folder, /sk reload shop, replace the files in /plugins/Shop/shops with the provided .yml shop files, type /shop reload and you are good to go!
+Place the skript inside your /scripts folder, /sk reload shop, replace the files in /plugins/Shop/shops with the provided yml shop files, type /shop reload and you are good to go!
 
 Please message **Pieter#8471** on discord for support or join my discord https://discord.gg/FM6RehvA3E.
 
