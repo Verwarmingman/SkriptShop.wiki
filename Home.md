@@ -16,7 +16,7 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Create your own shop layouts
 * Infinite shop pages are possible
 * Fully configurable sounds and messages
-* Plugin like configuration: Configure everything from /plugins/Robot folder!
+* Plugin like configuration: Configure everything from /plugins/Shop folder!
 
 # 2. Dependencies
 * Skript v2.6.X
