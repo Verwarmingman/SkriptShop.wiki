@@ -20,7 +20,7 @@ Do not distribute the skript without permission! Thanks in advance :)
 
 # 2. Dependencies
 * Skript v2.6.X
-* SkBee v1.15.1
+* SkBee v2.1.0
 * Skript-gui vLatest
 * Skript-yaml vLatest
 * Vault vLatest
